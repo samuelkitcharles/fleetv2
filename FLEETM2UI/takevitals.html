@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Combine</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" 
+rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/dark.css">
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+  <link rel="stylesheet" href="takevitals.css">
+</head>
+<body>
+  <header>
+    <h1 class="gradient-text">Combine x Fleet Coach</h1>
+    
+  <nav>
+  <ul class="counterskew">
+    <li  onclick="window.location.href='teamview.html'">TEAM</li>
+    <li class="active" onclick="window.location.href='#'">COLLECT STATS</li>
+    <li  onclick="window.location.href='#'">LIVE RESULTS</li>
+    <li  onclick="window.location.href='#'">TOP PERFORMERS</li>
+  </ul>
+</nav>
+  </header>
+
+  <main>
+    <!-- Events -->
+     <div class="events-cont">
+     <h3 class="gradient-text">EVENTS</h3>
+    <section class="events">
+      <button class="event" data-event="40-YRD DASH">40-YRD DASH</button>
+      <button class="event" data-event="10-YRD SPLIT">10-YRD SPLIT</button>
+      <button class="event" data-event="VERTICAL JUMP">VERTICAL JUMP</button>
+      <button class="event" data-event="BROAD JUMP">BROAD JUMP</button>
+      <button class="event" data-event="3 CONE DRILL">3 CONE DRILL</button>
+      <button class="event" data-event="SHUTTLE RUN">SHUTTLE RUN</button>
+      <button class="event" data-event="BENCH PRESS">BENCH PRESS</button>
+    </section>
+    </div>
+
+    <div class="drillheader-player-cont">
+    <!-- Drill Header -->
+    <h2 id="drill-header" class="gradient-text">SELECT A DRILL</h2>
+
+<!-- Players List -->
+<section id="players-list">
+  <div class="player" data-id="1">
+    <div class="player-info">
+      <img src="images/player2.webp" alt="">
+      <span class="info">Luke Kandra</span>
+    </div>
+    <div class="actions">
+      <input type="text" placeholder="Enter value">
+      <button class="save-btn">Save</button>
+      <button class="retake-btn" style="display:none;">Retake</button>
+    </div>
+  </div>
+
+  <div class="player" data-id="2">
+    <div class="player-info">
+      <img src="images/player3.webp" alt="">
+      <span class="info">CJ Dippre</span>
+    </div>
+    <div class="actions">
+      <input type="text" placeholder="Enter value">
+      <button class="save-btn">Save</button>
+      <button class="retake-btn" style="display:none;">Retake</button>
+    </div>
+  </div>
+
+  <div class="player" data-id="3">
+    <div class="player-info">
+      <img src="images/player4.webp" alt="">
+      <span class="info">Jacob Johning</span>
+    </div>
+    <div class="actions">
+      <input type="text" placeholder="Enter value">
+      <button class="save-btn">Save</button>
+      <button class="retake-btn" style="display:none;">Retake</button>
+    </div>
+  </div>
+</section>
+
+
+</div>
+
+<!-- Confirmation Popup -->
+<div id="confirm-popup" class="popup hidden">
+  <div class="popup-content">
+    <p>Are you sure you want to retake this stat?</p>
+    <button id="confirm-retake">Retake</button>
+    <button id="cancel-retake">Cancel</button>
+  </div>
+</div>
+
+  </main>
+
+  <script src="takevitals.js"></script>
+</body>
+</html>

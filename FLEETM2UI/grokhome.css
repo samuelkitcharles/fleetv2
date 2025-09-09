@@ -1,0 +1,674 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #3d3df3, #404ef7, #435ef7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.purplesection {
+  background: linear-gradient(90deg, #3d3df3, rgb(64, 78, 247), #435ef7);
+  height: 40vh;
+  width: 100%;
+  position: relative;
+}
+
+.navbar1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  font-size: clamp(14px, 2vw, 16px);
+  padding: 0 clamp(10px, 2vw, 20px);
+}
+
+.worddashboard {
+  opacity: 80%;
+  font-size: clamp(12px, 2vw, 14px);
+}
+
+.fleetlogo {
+  display: inline-flex;
+  align-items: center;
+  margin-left: clamp(10px, 2vw, 20px);
+  margin-top: clamp(4px, 1.5vw, 10px);
+}
+
+.fleetlogo img {
+  height: clamp(30px, 3.8vw, 38px);
+  width: auto;
+  display: block;
+}
+
+.logodivider {
+  color: white;
+  font-size: clamp(12px, 2vw, 18px);
+  margin-right: clamp(10px, 2vw, 20px);
+  opacity: 70%;
+}
+
+.top-navbar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(4px, 1.5vw, 10px);
+}
+
+.top-navbar ul {
+  list-style: none;
+  display: flex;
+  gap: clamp(20px, 3vw, 30px);
+  padding: 0;
+  margin: 0;
+}
+
+.top-navbar li {
+  font-size: clamp(12px, 1.8vw, 14px);
+  cursor: pointer;
+  font-weight: normal;
+  transition: 0.2s;
+}
+
+.top-navbar li:hover {
+  font-weight: bold;
+}
+
+.top-navbar li.active {
+  font-weight: bold;
+}
+
+.burgericon {
+  display: none;
+  margin: clamp(10px, 2vw, 15px);
+  font-size: clamp(20px, 3vw, 24px);
+  cursor: pointer;
+}
+
+.coachprofile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: clamp(20px, 3vw, 80px) auto 0;
+  width: clamp(200px, 40%, 300px);
+  padding: clamp(10px, 2vw, 20px);
+}
+
+.coachimage {
+  width: clamp(80px, 10vw, 96px);
+  height: clamp(80px, 10vw, 96px);
+  border: 2px solid #ffffff6e;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.coachimage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.coachinfo h2 {
+  font-size: clamp(14px, 2vw, 16px);
+  font-weight: bold;
+  color: white;
+  margin: 0;
+  text-align: center;
+}
+
+.coachinfo p {
+  font-size: clamp(10px, 1.5vw, 12px);
+  color: white;
+  font-weight: normal;
+  margin: 5px 0 0 0;
+  text-align: center;
+}
+
+.coachactions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 20px;
+  font-size: clamp(12px, 1.8vw, 13px);
+  font-weight: bold;
+  color: rgba(255, 255, 255, 0.627);
+  cursor: pointer;
+}
+
+.coachactions svg {
+  font-size: clamp(14px, 2vw, 16px);
+  width: clamp(20px, 3vw, 24px);
+  height: clamp(20px, 3vw, 24px);
+}
+
+.hero-section {
+  width: clamp(300px, 65%, 1000px);
+  max-width: 100%;
+  height: auto;
+  min-height: 30vh;
+  background-color: white;
+  padding: clamp(15px, 2vw, 20px);
+  border-radius: 15px;
+  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.1);
+  margin: -150px auto 30px clamp(20px, 5vw, 50px);
+  text-align: left;
+  z-index: 10;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.hero-section img {
+  position: absolute;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-height: clamp(100px, 20vw, 150px);
+  object-fit: contain;
+  z-index: 20;
+}
+
+.hero-section h3 {
+  margin-bottom: 0;
+  font-size: clamp(16px, 2.5vw, 20px);
+}
+
+.hero-section p.date {
+  margin-top: 5px;
+  font-size: clamp(10px, 1.5vw, 12px);
+  font-weight: 410;
+}
+
+.heroinformation {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  background: white;
+  border-radius: 15px;
+}
+
+.heroshadowbox {
+  padding: 6px;
+  background: linear-gradient(to right, rgb(208, 205, 239) 30%, white 95%);
+  border-radius: 12px;
+}
+
+.squadsummary {
+  background: linear-gradient(to right, #3d3df3 30%, white 95%);
+  color: white;
+  font-weight: bold;
+  font-size: clamp(10px, 1.5vw, 11px);
+  padding: 2px 10px;
+  margin: 0;
+  border-radius: 12px;
+}
+
+.gameday {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 20vh;
+  border-radius: 15px;
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(110, 97, 228, 0.1);
+  margin-top: 20px;
+}
+
+.gameday p {
+  font-weight: bold;
+  font-style: italic;
+  margin: 0;
+  position: relative;
+  top: auto;
+  left: auto;
+  transform: none;
+  width: 100%;
+  padding: 10px;
+  font-size: clamp(12px, 2vw, 14px);
+}
+
+.coach-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  width: clamp(180px, 50%, 220px);
+  position: relative;
+  top: auto;
+  left: auto;
+  margin: 20px auto;
+}
+
+.grid-box {
+  padding: 8px;
+  text-align: center;
+  font-size: clamp(9px, 1.5vw, 10px);
+  font-weight: bold;
+  color: rgb(94, 94, 94);
+  margin: 0;
+}
+
+.grid-box svg,
+.grid-box img {
+  width: clamp(20px, 3vw, 24px);
+  height: clamp(20px, 3vw, 24px);
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.grid-box:nth-last-child(2) {
+  background: linear-gradient(90deg, #3d3df3, #404ef7, #435ef7);
+  color: white;
+  border-radius: 10px;
+  padding: 15px;
+  grid-column: span 1;
+  grid-row: span 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.features {
+  width: clamp(300px, 65%, 1000px);
+  max-width: 100%;
+  margin: 20px auto 0 clamp(20px, 5vw, 50px);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 15px;
+  box-sizing: border-box;
+}
+
+.featuresbox {
+  flex: 1;
+  min-width: clamp(200px, 45%, 300px);
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 20px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.playerbox {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 10px;
+  position: relative;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.playerbox::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("images/foxeslogopurple.png") no-repeat center center;
+  background-size: clamp(100px, 20vw, 120px) auto;
+  opacity: 0.15;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.playerbox img {
+  max-height: clamp(80px, 15vw, 100px);
+  width: auto;
+  object-fit: contain;
+  align-self: flex-end;
+  margin-bottom: -15px;
+  margin-left: -15px;
+  z-index: 1;
+}
+
+.featurestext {
+  text-align: right;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 1;
+}
+
+.featurestext h3 {
+  font-size: clamp(18px, 2.5vw, 20px);
+  font-weight: bold;
+  margin: 0 0 5px 0;
+}
+
+.featurestext p {
+  margin: 0;
+  font-size: clamp(9px, 1.5vw, 10px);
+  font-weight: 800;
+}
+
+.calendar-grid {
+  font-size: clamp(10px, 1.5vw, 12px);
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  margin: 10px auto;
+  padding: 8px;
+  background: #2b2b2b;
+  border-radius: 12px;
+  color: #fff;
+  max-width: clamp(200px, 80%, 240px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.calendar-grid .weekday {
+  font-weight: bold;
+  color: #969696;
+}
+
+#month-label {
+  text-align: left;
+  font-size: clamp(10px, 1.5vw, 11px);
+  font-weight: bold;
+  color: #fff;
+  margin: 0;
+  padding: 6px;
+  background: #2b2b2b;
+  border-radius: 12px;
+}
+
+.calendar-grid div {
+  font-size: clamp(8px, 1.2vw, 9px);
+  text-align: center;
+  width: clamp(18px, 3vw, 20px);
+  height: clamp(18px, 3vw, 20px);
+  line-height: clamp(18px, 3vw, 20px);
+  border-radius: 50%;
+  transition: 0.3s ease;
+  cursor: pointer;
+  color: #bbb;
+  margin: auto;
+}
+
+.calendar-grid div:nth-child(n+8):nth-child(-n+14),
+.calendar-grid div:nth-child(n+22):nth-child(-n+28),
+.calendar-grid div:nth-child(n+36):nth-child(-n+42) {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+}
+
+.calendar-grid div:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.calendar-grid div.today {
+  background: linear-gradient(90deg, #3d3df3, #404ef7, #435ef7);
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.calendar-grid .empty {
+  visibility: hidden;
+}
+
+.special-feature {
+  background: linear-gradient(90deg, #3d3df3, #404ef7, #435ef7);
+  border-radius: 15px;
+  position: relative;
+  overflow: hidden;
+  color: #ffffff;
+}
+
+.special-feature::after {
+  content: "";
+  position: absolute;
+  top: -25px;
+  right: -25px;
+  width: clamp(80px, 15vw, 90px);
+  height: clamp(80px, 15vw, 90px);
+  background: #141414;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 8px #ffffff;
+  z-index: 1;
+}
+
+.special-feature::before {
+  content: "↙";
+  position: absolute;
+  top: 8px;
+  right: 15px;
+  font-size: clamp(20px, 3vw, 24px);
+  color: #ffffff;
+  z-index: 2;
+}
+
+.special-feature .feature-content {
+  position: relative;
+  z-index: 5;
+}
+
+.special-feature h3 {
+  font-size: clamp(14px, 2vw, 16px);
+  margin-bottom: 5px;
+}
+
+.special-feature .infocoachcorner {
+  font-size: clamp(18px, 2.5vw, 20px);
+  font-weight: bold;
+  margin: 0;
+}
+
+.special-feature .subtext {
+  font-size: clamp(12px, 1.8vw, 14px);
+  opacity: 0.8;
+}
+
+/* Small Phones (Portrait) */
+@media (max-width: 576px) and (orientation: portrait) {
+  .hero-section {
+    display: none;
+  }
+
+  .purplesection {
+    height: auto;
+    min-height: 30vh;
+    padding-bottom: 20px;
+  }
+
+  .coachprofile {
+    width: clamp(180px, 80%, 250px);
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .top-navbar ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 50px;
+    right: 10px;
+    background: white;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+  }
+
+  .top-navbar ul.active {
+    display: flex;
+  }
+
+  .burgericon {
+    display: inline;
+  }
+
+  .features {
+    flex-direction: column;
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .featuresbox {
+    min-width: 100%;
+  }
+
+  .playerbox img {
+    max-height: 80px;
+    margin-bottom: -10px;
+    margin-left: -10px;
+  }
+
+  .featurestext h3 {
+    font-size: 16px;
+  }
+
+  .featurestext p {
+    font-size: 9px;
+  }
+
+  .coach-grid {
+    width: clamp(160px, 80%, 200px);
+    gap: 6px;
+  }
+
+  .calendar-grid {
+    max-width: 200px;
+  }
+}
+
+/* Phones (Landscape) */
+@media (max-width: 896px) and (orientation: landscape) {
+  .hero-section {
+    display: block;
+    width: 90%;
+    margin: -100px auto 20px 20px;
+    padding: 15px;
+  }
+
+  .hero-section img {
+    max-height: 100px;
+    top: -50px;
+  }
+
+  .purplesection {
+    height: 35vh;
+  }
+
+  .coachprofile {
+    width: clamp(180px, 40%, 250px);
+    margin: 15px auto;
+  }
+
+  .features {
+    width: 90%;
+    margin: 20px auto;
+    flex-wrap: wrap;
+  }
+
+  .featuresbox {
+    min-width: clamp(180px, 45%, 250px);
+  }
+
+  .top-navbar ul {
+    gap: 20px;
+  }
+
+  .calendar-grid {
+    max-width: 220px;
+  }
+}
+
+/* Tablets (Portrait and Landscape) */
+@media (min-width: 577px) and (max-width: 768px) {
+  .hero-section {
+    width: 90%;
+    margin: -120px auto 20px 20px;
+    padding: 15px;
+  }
+
+  .hero-section img {
+    max-height: 120px;
+    top: -50px;
+  }
+
+  .purplesection {
+    height: 35vh;
+  }
+
+  .coachprofile {
+    width: clamp(200px, 50%, 280px);
+    margin: 20px auto;
+  }
+
+  .features {
+    width: 90%;
+    margin: 20px auto;
+    flex-wrap: wrap;
+  }
+
+  .featuresbox {
+    min-width: clamp(200px, 45%, 280px);
+  }
+
+  .top-navbar ul {
+    gap: 25px;
+  }
+
+  .calendar-grid {
+    max-width: 240px;
+  }
+
+  .burgericon {
+    display: none;
+  }
+
+  .top-navbar ul {
+    display: flex;
+  }
+}
+
+/* Desktops and Larger Screens */
+@media (min-width: 769px) {
+  .hero-section {
+    width: clamp(600px, 65%, 1000px);
+    margin: -150px auto 30px clamp(20px, 5vw, 50px);
+  }
+
+  .features {
+    width: clamp(600px, 65%, 1000px);
+    flex-wrap: nowrap;
+  }
+
+  .featuresbox {
+    min-width: 200px;
+  }
+
+  .coachprofile {
+    width: clamp(200px, 40%, 300px);
+  }
+
+  .calendar-grid {
+    max-width: 260px;
+  }
+
+  .burgericon {
+    display: none;
+  }
+
+  .top-navbar ul {
+    display: flex;
+  }
+}

@@ -1,0 +1,566 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #3d3df3, #404ef7, #435ef7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* for Firefox */
+  color: transparent;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.purplesection {
+  background: linear-gradient(90deg, #3d3df3, rgb(64, 78, 247), #435ef7);
+  height: 40vh; /* quarter of the viewport height */
+  width: 100%;
+}
+
+.navbar1 {
+  display: flex;
+  align-items: center; /* vertical alignment */
+  justify-content: space-between;
+  color: white;
+  font-size: 16px;
+}
+.worddashboard {
+  opacity: 80%;
+  font-size: clamp(12px, 2vw, 16px);
+}
+.fleetlogo {
+  display: inline-flex;
+  align-items: center;
+  margin-left: clamp(10px, 2vw, 40px); /* responsive left margin */
+  margin-top: clamp(4px, 1.5vw, 12px); /* responsive top margin */
+}
+
+.fleetlogo img {
+  height: clamp(34px, 3.8vw, 42px); /* responsive logo size */
+  width: auto;
+  display: block;
+}
+
+.logodivider {
+  color: white;
+  font-size: clamp(12px, 2vw, 20px); /* responsive sizing */
+  margin-right: 5%;
+  opacity: 70%;
+}
+
+.top-navbar {
+  width: 100%;
+  display: flex;
+  justify-content: center; /* center navbar horizontally */
+  margin-top: clamp(4px, 1.5vw, 12px); /* distance from top or logo section */
+}
+
+.top-navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 40px; /* space between links */
+  padding: 0;
+  margin: 0;
+}
+
+.top-navbar li {
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: normal;
+  transition: 0.2s;
+}
+
+.top-navbar li:hover {
+  font-weight: bold;
+}
+
+.top-navbar li.active {
+  font-weight: bold; /* highlight current page */
+}
+
+.burgericon {
+  display: none;
+  margin: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.coachprofile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: clamp(0px, 2vw, 0px);
+  margin-top: clamp(24px, 3vw, 104px); /* bigger top margin */
+  /*border: 2px solid white;*/
+  width: 40%;
+  max-width: 300px;
+  min-width: 200px;
+}
+
+/* Circular coach image with border */
+.coachimage {
+  width: 96px;
+  height: 96px;
+  border: 2px solid #ffffff6e; /* outer circle border (purple) */
+  border-radius: 50%; /* makes it a circle */
+  overflow: hidden; /* ensures image stays inside circle */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.coachimage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* keeps aspect ratio, fills circle */
+}
+
+/* Coach info */
+.coachinfo h2 {
+  font-size: 15px;
+  font-weight: bold;
+  color: white;
+  margin: 0;
+  text-align: center;
+}
+
+.coachinfo p {
+  font-size: 12px;
+  color: white;
+  font-weight: normal;
+  margin: 5px 0 0 0;
+  text-align: center;
+}
+
+.coachactions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px; /* spacing between icon and text */
+  margin-top: 30px;
+  font-size: 13px;
+  font-weight: bold;
+  color: rgba(255, 255, 255, 0.627);
+  cursor: pointer; /* makes it look clickable */
+}
+
+.coachactions svg {
+  font-size: 16px; /* make icon slightly larger than text */
+  width: 24px; /* larger than default 16px */
+  height: 24px;
+}
+
+/* Hero section overlapping purple and white areas */
+.hero-section {
+  width: 65%; /* adjust width as needed */
+  max-width: 1200px;
+  height: 40vh;
+  background-color: white; /* or any color you want */
+  padding: 1px 20px 20px 20px;
+  border-radius: 20px;
+  box-shadow: 0 30px 30px rgba(0, 0, 0, 0.1);
+
+  /* Positioning for overlap */
+  margin: -230px clamp(20px, 8vw, 150px) 50px auto; /* negative top margin pulls it upward over purple section */
+  text-align: left;
+  z-index: 10; /* ensures it sits on top */
+  position: relative;
+  box-sizing: border-box; /* keeps padding inside width */
+  overflow: visible;
+}
+
+.hero-section img {
+  position: absolute;
+  top: -80px; /* moves the helmet out of the box */
+  left: 50%; /* start centering */
+  transform: translateX(-50%); /* perfect center */
+  max-height: 123%; /* allow a little overflow */
+  object-fit: contain;
+  z-index: 20;
+}
+.hero-section h3 {
+  margin-bottom: 0px; /* removes default top & bottom margins */
+}
+
+.hero-section p.date {
+  margin-top: 0px;
+  font-size: 12px;
+  font-weight: 410;
+}
+
+.heroinformation {
+  width: 30%;
+  max-width: 30%;
+  height: 17vh;
+  background: rgb(255, 255, 255);
+  border-radius: 20px;
+}
+
+.heroshadowbox{
+  padding: 6px;
+  background: linear-gradient(to right, rgb(208, 205, 239) 30%, white 95%);
+  border-radius: 14px;
+}
+.squadsummary {
+ background: linear-gradient(to right, #3d3df3 30%, white 95%);
+  color: white;
+  font-weight: bold;
+  font-size: 11px;
+  padding-top: 2px;
+  padding-left: 10px;
+  padding-bottom: 2px;
+  margin: 0%;
+  border-radius: 12px;
+}
+
+.gameday {
+  position: absolute; /* positions relative to .hero-section */
+  top: 20px; /* adjust vertical position */
+  right: 20px; /* right edge of the hero section */
+  width: 30%; /* adjust width as needed */
+  height: 35vh; /* match .heroinformation */
+  border-radius: 20px;
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(110, 97, 228, 0.1);
+}
+
+.gameday p {
+  font-weight: bold;
+  font-style: italic;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    text-align: center;
+    width: 90%; /* prevents text from touching edges */
+}
+
+.coach-grid {
+display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 boxes per row */
+  gap: 10px; /* space between boxes */
+  width: 200px; /* controls overall width of grid */
+  position: absolute;
+  top: 380px; /* adjust this value to position where you want */
+  left: 50px; /* distance from left edge */
+}
+
+.grid-box {
+  padding: 10px;
+  text-align: center;
+  font-size: 10px;
+  font-weight: bold;
+  color: rgb(94, 94, 94);
+  margin: 0px;
+}
+
+.grid-box svg {
+  width: 24px; /* larger than default 16px */
+  height: 24px;
+}
+
+.grid-box img {
+  max-width: 45%; /* scale down to fit box width */
+  max-height: 45%; /* scale down to fit box height */
+  object-fit: contain; /* preserve aspect ratio */
+  display: block; /* remove inline spacing */
+  margin: 0 auto; /* center horizontally */
+}
+
+.grid-box:nth-last-child(2) {
+  background: linear-gradient(90deg, #3d3df3, #404ef7, #435ef7);
+  color: white;
+  border-radius: 10%;
+  padding: 20%;
+  grid-column: span 1; /* make it double width */
+  grid-row: span 2; /* make it double height */
+  align-items: center; /* vertical centering */
+  justify-content: center; /* horizontal centering */
+}
+
+.features {
+  width: 65%; /* same as hero section */
+  max-width: 1200px; /* keep them aligned */
+  margin: 0 clamp(20px, 8vw, 150px) 0 auto; /* center horizontally */
+  display: flex;
+  gap: 20px; /* space between boxes */
+  box-sizing: border-box;
+}
+
+.featuresbox {
+  flex: 1; /* equal width */
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 
+  0 30px 30px rgba(0, 0, 0, 0.08),   /* bottom shadow */
+ -20px 0 30px rgba(0, 0, 0, 0.05),   /* left shadow */
+  0 -20px 30px rgba(0, 0, 0, 0.05);  /* top shadow */
+  text-align: center;
+}
+
+/* PLAYER'S BOX!!!*/
+.playerbox {
+  display: flex;            /* image + text side by side */
+  align-items: flex-end;    /* align image to the bottom */
+  justify-content: flex-start;
+  gap: 15px;                /* space between image and text */
+  position: relative;
+  overflow: hidden;         /* keep it tidy */
+
+  background-color: #fff;
+}
+
+.playerbox::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("images/foxeslogopurple.png") no-repeat center center; /*center center to make the image centered you can make it bottom left or so*/
+  background-size: 150px auto;   /* adjust size */
+  opacity: 0.15;                 /* subtle watermark */
+  pointer-events: none;          /* don't block clicks */
+  z-index: 0;                    /* sit behind content */
+}
+
+/* Image styling */
+.playerbox img {
+  max-height: 120px;
+  width: auto;
+  height: auto;            /* make it smaller */
+  object-fit: contain;      /* keep proportions */
+  align-self: flex-end;     /* flush at bottom */
+  margin-bottom: -20px;
+  margin-left: -20px;
+
+  z-index: 1; /* keep player on top of watermark */
+}
+
+/* Text styling */
+.featurestext {
+  text-align: right;
+  flex: 1;                  /* take remaining space */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+   z-index: 1; /* keep text above watermark */
+}
+
+.featurestext h3 {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0 0 5px 0;
+}
+
+.featurestext p {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+/*CALENDARRRRRR*/
+/* Container for calendar grid */
+.calendar-grid {
+  font-size: 12px; /*WHOLE CALENDAR SMALLER*/
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px; /*WHOLE CALENDAR SMALLER*/
+  margin: 2px auto;
+  padding: 8px; /*WHOLE CALENDAR SMALLER*/
+  background: #2b2b2b; /* dark background */
+  border-radius: 12px;
+  color: #fff; /* white text */
+  max-width: 260px; /*WHOLE CALENDAR SMALLER*/
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.calendar-grid .weekday {
+    font-weight: bold;
+    color: #969696;
+  }
+
+/* Month label */
+#month-label {
+  text-align: left;
+  font-size: 11px; /*WHOLE CALENDAR SMALLER*/
+  font-weight: bold;
+  color: #fff;
+  margin: 0 0 0 0;
+  padding: 6px; /*WHOLE CALENDAR SMALLER*/
+  background: #2b2b2b;
+  border-radius: 12px;
+}
+
+/* Calendar day cells */
+.calendar-grid div {
+  font-size: 9px;       /*WHOLE CALENDAR SMALLER*/
+  text-align: center;
+  width: 20px;           /* smaller width */ /*WHOLE CALENDAR SMALLER*/
+  height: 20px;          /* equal height */ /*WHOLE CALENDAR SMALLER*/
+  line-height: 20px;     /* vertically centers the number */ /*WHOLE CALENDAR SMALLER*/
+  border-radius: 50%; 
+  transition: 0.3s ease;
+  cursor: pointer;
+  color: #bbb; /* default gray text */
+  margin: auto; /* centers the circle inside the grid cell */
+}
+
+.calendar-grid div:nth-child(n+8):nth-child(-n+14),
+.calendar-grid div:nth-child(n+22):nth-child(-n+28),
+.calendar-grid div:nth-child(n+36):nth-child(-n+42) {
+  background: rgba(255, 255, 255, 0.05); /* light grey tint */
+  border-radius: 20px; /* remove circle background effect */
+}
+
+/* Hover effect */
+.calendar-grid div:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+/* Today highlight */
+.calendar-grid div.today {
+  background: linear-gradient(90deg, #3d3df3, #404ef7, #435ef7) !important;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Empty days (from prev/next month) */
+.calendar-grid .empty {
+  visibility: hidden;
+}
+
+/*COACH FILES BOX*/
+/* Normal featuresbox stays the same */
+
+.special-feature {
+  background: linear-gradient(90deg, #3d3df3, #404ef7, #435ef7); 
+  border-radius: 20px;
+  position: relative; /* needed for circle */
+  overflow: hidden;
+  color: #ffffff;
+}
+
+/* Circle in corner */
+.special-feature::after {
+  content: "";
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 100px;
+  height: 100px;
+  background: #141414;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 10px #ffffff;
+  z-index: 1;
+}
+
+/* Arrow inside circle */
+.special-feature::before {
+  content: "↙";
+  position: absolute;
+  top: 10px;
+  right: 18px;
+  font-size: 28px;
+  color: #ffffff;
+  z-index: 2;
+}
+
+/* Text styles inside */
+.special-feature .feature-content {
+  position: relative;
+  z-index: 5; /* keep text above background shapes */
+}
+
+.special-feature h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.special-feature .infocoachcorner {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+.special-feature .subtext {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+
+@media (max-width: 768px) {
+  .playerbox img {
+    max-height: 90px;
+    margin-bottom: -10px;
+    margin-left: -10px;
+  }
+
+  .featurestext h3 {
+    font-size: 18px;
+  }
+
+  .featurestext p {
+    font-size: 9px;
+  }
+}
+
+
+/* Responsive stacking on smaller screens */
+@media (max-width: 768px) {
+  .boxes-container {
+    margin: 0 auto;  /* center when hero is hidden */
+    width: 90%;      /* breathing room on small screens */
+  }
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  /* Hide normal links */
+  .top-navbar ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px; /* below navbar */
+    right: 20px;
+    background: white; /* optional */
+    padding: 10px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Show burger icon */
+  .burgericon {
+    display: inline;
+  }
+
+  /* Toggle menu when active */
+  .top-navbar ul.active {
+    display: flex;
+  }
+
+  .coachprofile {
+    display: flex;
+    flex-direction: column; /* image on top, info below */
+    align-items: center;
+    margin: clamp(10px, 1.5vw, 40px) auto; /* top/bottom | left/right auto */
+    border: 2px solid white;
+    width: 40%; /* 40% of the parent container */
+    max-width: 350px; /* optional: limit how wide it can get */
+    min-width: 200px; /* optional: limit how narrow it can get */
+  }
+
+  .hero-section {
+    display: none;
+  }
+}
